@@ -73,7 +73,7 @@ License) are installed with the tool and used automatically. To use another font
 see [docs/FONTS.md](docs/FONTS.md), a step-by-step guide for beginners (`bt fonts`
 lists what Typst can use).
 
-> **Tested on:** Termux (Android) only, so far. The other rows come from package
+> **Tested on:** Termux (Android), Arch Linux (btw), Alpine Linux (the distro I am using on my laptop), Fedora KDE Plasma 44, so far. The other rows come from package
 > documentation and package names change; please open an issue if something needs
 > correcting. `bt doctor` checks your whole setup.
 
